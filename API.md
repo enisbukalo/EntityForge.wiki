@@ -1,6 +1,6 @@
 # API Reference
 
-This page documents the public API for the 2D Game Engine, including all components and systems.
+This page documents the public API for EntityForge, including all components and systems.
 
 ---
 

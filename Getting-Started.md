@@ -24,8 +24,8 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/enisbukalo/2D_Game_Engine.git
-cd 2D_Game_Engine
+git clone https://github.com/enisbukalo/EntityForge.git
+cd EntityForge
 ```
 
 ### 2. Start the Docker Environment

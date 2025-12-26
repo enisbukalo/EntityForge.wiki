@@ -1,4 +1,4 @@
-# 2D Game Engine
+# EntityForge
 
 A modern C++ 2D game engine built with **SFML 3.x**, featuring an Entity Component System (ECS) architecture — lightweight and targeted for individuals who just want to code their games.
 
@@ -14,5 +14,5 @@ A modern C++ 2D game engine built with **SFML 3.x**, featuring an Entity Compone
 
 ## 🔗 Resources
 
-- [GitHub Repository](https://github.com/enisbukalo/2D_Game_Engine)
-- [LICENSE](https://github.com/enisbukalo/2D_Game_Engine/blob/master/LICENSE.md)
+- [GitHub Repository](https://github.com/enisbukalo/EntityForge)
+- [LICENSE](https://github.com/enisbukalo/EntityForge/blob/master/LICENSE.md)
